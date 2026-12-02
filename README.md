@@ -81,3 +81,5 @@ A curated list of awesome OpenAI's Whisper
 * [OpenAI open-sources Whisper, a multilingual speech recognition system](https://techcrunch.com/2022/09/21/openai-open-sources-whisper-a-multilingual-speech-recognition-system/)
 * [OpenAI Releases 1.6 Billion Parameter Multilingual Speech Recognition AI Whisper](https://www.infoq.com/news/2022/10/openai-whisper-speech/)
 * [OpenAI Releases Whisper: A New Open-Source Machine Learning Model For Multi-Lingual Automatic Speech Recognition](https://www.marktechpost.com/2022/09/27/openai-releases-whisper-a-new-open-source-machine-learning-model-for-multi-lingual-automatic-speech-recognition/)
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
