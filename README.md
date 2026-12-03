@@ -42,6 +42,7 @@ A curated list of awesome OpenAI's Whisper
 * [WhisperX: Automatic Speech Recognition with Accurate Word-level Timestamps.](https://github.com/m-bain/whisperX) ![](https://img.shields.io/github/stars/m-bain/whisperX?style=social)
 * [stable-ts - Stabilizing Timestamps for Whisper](https://github.com/jianfch/stable-ts) ![](https://img.shields.io/github/stars/jianfch/stable-ts?style=social)
 * [buzz - Buzz transcribes audio from your computer's microphones to text using OpenAI's Whisper](https://github.com/chidiwilliams/buzz) ![](https://img.shields.io/github/stars/chidiwilliams/buzz?style=social)
+* [VoxtMini - Local macOS voice input app to transcribe, translate, and rewrite in any app using on-device models](https://github.com/hehehai/VoxtMini) ![](https://img.shields.io/github/stars/hehehai/VoxtMini?style=social)
 * [whispering - Streaming transcriber with whisper](https://github.com/shirayu/whispering) ![](https://img.shields.io/github/stars/shirayu/whispering?style=social)
 * [whisper-youtube - 🔉 Youtube Videos Transcription with OpenAI's Whisper](https://github.com/ArthurFDLR/whisper-youtube) ![](https://img.shields.io/github/stars/ArthurFDLR/whisper-youtube?style=social)
 * [Speaker Identification - Pyannote plays and Whisper rhymes](https://github.com/Majdoddin/nlp) ![](https://img.shields.io/github/stars/Majdoddin/nlp?style=social)
