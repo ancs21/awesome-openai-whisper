@@ -61,6 +61,7 @@ A curated list of awesome OpenAI's Whisper
 * [WhisperSubs - Jellyfin plugin for local AI-powered subtitle generation using whisper.cpp](https://github.com/GeiserX/whisper-subs) ![](https://img.shields.io/github/stars/GeiserX/whisper-subs?style=social)
 
 * [Uttera STT (vLLM) - self-hosted, OpenAI-compatible Whisper server with continuous batching for high-throughput GPU transcription](https://github.com/uttera/uttera-stt-vllm) ![](https://img.shields.io/github/stars/uttera/uttera-stt-vllm?style=social)
+* [PodLocal - Open-source local-first podcast transcriber & interactive Web Reader (faster-whisper + Docker/Ollama on Linux/Windows, MLX on Apple Silicon) with RSS auto-watch and Obsidian/Notion/SRT/VTT export](https://github.com/JinghaoZhao/podlocal) ![](https://img.shields.io/github/stars/JinghaoZhao/podlocal?style=social)
 * [voiceio - Offline voice dictation for Linux that types into the focused app on Wayland and X11, using Whisper (faster-whisper) or Parakeet](https://github.com/Hugo0/voiceio) ![](https://img.shields.io/github/stars/Hugo0/voiceio?style=social)
 * [YazSes - Offline hold-to-talk dictation for Linux (X11 and Wayland), macOS and Windows, built on faster-whisper; also transcribes recordings and meetings with speaker labels](https://github.com/MSKazemi/yazses) ![](https://img.shields.io/github/stars/MSKazemi/yazses?style=social)
 
