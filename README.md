@@ -41,6 +41,7 @@ A curated list of awesome OpenAI's Whisper
 * [Whisper as a Service (GUI and API for OpenAI Whisper)](https://github.com/schibsted/WAAS) ![](https://img.shields.io/github/stars/schibsted/WAAS?style=social)
 * [WhisperX: Automatic Speech Recognition with Accurate Word-level Timestamps.](https://github.com/m-bain/whisperX) ![](https://img.shields.io/github/stars/m-bain/whisperX?style=social)
 * [stable-ts - Stabilizing Timestamps for Whisper](https://github.com/jianfch/stable-ts) ![](https://img.shields.io/github/stars/jianfch/stable-ts?style=social)
+* [WhisperWeb SRT Generator (Browser Web App for Whisper Transcription & Subtitles)](https://whisperweb.art/tools/srt-generator) - Free zero-install browser tool for generating timecoded SRT subtitles and transcripts across 100+ languages.
 * [buzz - Buzz transcribes audio from your computer's microphones to text using OpenAI's Whisper](https://github.com/chidiwilliams/buzz) ![](https://img.shields.io/github/stars/chidiwilliams/buzz?style=social)
 * [whispering - Streaming transcriber with whisper](https://github.com/shirayu/whispering) ![](https://img.shields.io/github/stars/shirayu/whispering?style=social)
 * [whisper-youtube - 🔉 Youtube Videos Transcription with OpenAI's Whisper](https://github.com/ArthurFDLR/whisper-youtube) ![](https://img.shields.io/github/stars/ArthurFDLR/whisper-youtube?style=social)
