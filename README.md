@@ -72,7 +72,7 @@ A curated list of awesome OpenAI's Whisper
 
 ## Tutorials
 * [Convert Podcasts to Text With OpenAI’s Whisper API Using Python](https://betterprogramming.pub/openais-whisper-tutorial-42140dd696ee)
-* [Create your own speech to text application with Whisper from OpenAI and Flask](https://blog.paperspace.com/whisper-openai-flask-application-deployment/)
+* [Create your own speech to text application with Whisper from OpenAI and Flask](https://blog.paperspace.com/whisper-openai-flask-your-api-key/)
 * [How to Run OpenAI’s Whisper Speech Recognition Model](https://www.assemblyai.com/blog/how-to-run-openais-whisper-speech-recognition-model/)
 * [Speech-to-Text with OpenAI’s Whisper](https://towardsdatascience.com/speech-to-text-with-openais-whisper-53d5cea9005e)
 
