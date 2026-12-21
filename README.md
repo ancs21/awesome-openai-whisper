@@ -36,6 +36,7 @@ A curated list of awesome OpenAI's Whisper
 * [Whisper models on Hugging Face](https://huggingface.co/models?other=whisper) 
 
 ## Applications
+* [Speechlib - Speaker diarization, speaker recognition and Whisper transcription in one pipeline](https://github.com/NavodPeiris/speechlib) ![](https://img.shields.io/github/stars/NavodPeiris/speechlib?style=social)
 * [React hook for OpenAI Whisper](https://github.com/chengsokdara/use-whisper) ![](https://img.shields.io/github/stars/chengsokdara/use-whisper?style=social)
 * [🎞️ Subtitles generation tool (Web-UI + CLI + Python package)](https://github.com/abdeladim-s/subsai) ![](https://img.shields.io/github/stars/abdeladim-s/subsai?style=social)
 * [Whisper as a Service (GUI and API for OpenAI Whisper)](https://github.com/schibsted/WAAS) ![](https://img.shields.io/github/stars/schibsted/WAAS?style=social)
