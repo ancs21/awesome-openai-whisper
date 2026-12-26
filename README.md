@@ -76,6 +76,8 @@ A curated list of awesome OpenAI's Whisper
 * [How to Run OpenAI’s Whisper Speech Recognition Model](https://www.assemblyai.com/blog/how-to-run-openais-whisper-speech-recognition-model/)
 * [Speech-to-Text with OpenAI’s Whisper](https://towardsdatascience.com/speech-to-text-with-openais-whisper-53d5cea9005e)
 
+* [Audio Transcription Cost on a Rented GPU: Whisper & Parakeet vs Paid APIs (Interactive Calculator + faster-whisper setup)](https://fastgpu.co/transcription-cost)
+
 ## Articles
 * [Whispers of A.I.’s Modular Future](https://www.newyorker.com/tech/annals-of-technology/whispers-of-ais-modular-future)
 * [OpenAI open-sources Whisper, a multilingual speech recognition system](https://techcrunch.com/2022/09/21/openai-open-sources-whisper-a-multilingual-speech-recognition-system/)
