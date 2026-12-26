@@ -20,6 +20,7 @@ A curated list of awesome OpenAI's Whisper
 * [Uttera - EU-hosted, OpenAI-compatible speech (STT + TTS) API](https://uttera.ai)
   * [Source](https://codeberg.org/pluja/web-whisper)
 * [Whipscribe - Hosted Whisper API with URL ingestion, diarization, word timestamps, and multiple output formats; MCP server included](https://whipscribe.com)
+* [Modelworks - Hosted Whisper transcription API on an OpenAI-compatible endpoint, $0.006 per audio minute with a 250,000-character free allowance, no retention of content, published DPA](https://modelworks.dev/free-speech-to-text-api)
 
 ## Model Variants
 * [whisper-timestamped - Whisper  with word-level timestamps and confidence ](https://github.com/linto-ai/whisper-timestamped) ![](https://img.shields.io/github/stars/linto-ai/whisper-timestamped?style=social)
